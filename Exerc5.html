@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercício 5 - Tabela Centralizada</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 40px;
+            background-color: #f9f9f9;
+        }
+
+        h2 {
+            text-align: center; /* Centraliza o título da página */
+        }
+
+        table {
+            width: 80%;
+            /* CENTRALIZA A TABELA NA PÁGINA */
+            margin-left: auto;
+            margin-right: auto;
+            
+            border-collapse: collapse;
+            background-color: white;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        th {
+            background-color: #34495e;
+            color: white;
+            padding: 12px;
+            border: 1px solid #ddd;
+            /* CENTRALIZA O TEXTO DO CABEÇALHO */
+            text-align: center;
+        }
+
+        td {
+            padding: 10px;
+            border: 1px solid #ddd;
+            color: #555;
+            /* CENTRALIZA O TEXTO DENTRO DAS CÉLULAS */
+            text-align: center;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Exercício 5: Tabela com Dados Centralizados</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Nome</th>
+                <th>Idade</th>
+                <th>Curso</th>
+            </tr>
+        </thead>
+        
+        <tbody>
+            <tr>
+                <td>João</td>
+                <td>20</td>
+                <td>HTML</td>
+            </tr>
+            <tr>
+                <td>Fernanda</td>
+                <td>18</td>
+                <td>Lógica de Programação</td>
+            </tr>
+            <tr>
+                <td>Maria</td>
+                <td>23</td>
+                <td>Banco de Dados</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercício 2 - Tabela Colorida</title>
+    <style>
+        body {
+            background-color: #ffffcc; /* Fundo levemente amarelado */
+            font-family: Arial, sans-serif;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 70%;
+            margin-top: 20px;
+        }
+
+        th, td {
+            border: 1px solid #000;
+            padding: 8px;
+            text-align: center;
+        }
+
+        /* Cabeçalho e Rodapé com texto azul */
+        th, tfoot td {
+            color: blue;
+        }
+
+        /* Primeira coluna (Nomes) - Fundo Rosa */
+        tbody td:first-child {
+            background-color: #ffcccc;
+        }
+
+        /* Colunas de notas (2, 3 e 4) - Fundo Amarelo */
+        tbody td:nth-child(2), 
+        tbody td:nth-child(3), 
+        tbody td:nth-child(4) {
+            background-color: #ffff00;
+        }
+
+        /* Última coluna (Final) - Fundo Vermelho */
+        tbody td:last-child {
+            background-color: #ff0000;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <p>Disciplina de Análise Matemática</p>
+
+    <table>
+        <caption>Notas de 1999/2000</caption>
+        <thead>
+            <tr>
+                <th>Aluno</th>
+                <th>Frequência</th>
+                <th>1ª Chamada</th>
+                <th>2ª Chamada</th>
+                <th>Final</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td>Ana Maria</td><td>12.5</td><td>14.2</td><td></td><td>14</td></tr>
+            <tr><td>João</td><td>11.5</td><td>12.2</td><td></td><td>13</td></tr>
+            <tr><td>Rui Manuel</td><td>12.5</td><td>13.2</td><td></td><td>13</td></tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="4">Média</td>
+                <td>13.3</td>
+            </tr>
+        </tfoot>
+    </table>
+
+</body>
+</html>

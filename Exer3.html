@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercício 3 - Posicionamento</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            position: relative;
+            font-family: sans-serif;
+        }
+
+        .bloco {
+            width: 150px;
+            height: 100px;
+            position: absolute;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid black;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .topo-esq {
+            top: 0;
+            left: 0;
+            background-color: red;
+        }
+
+        .topo-dir {
+            top: 0;
+            right: 0;
+            background-color: yellow;
+        }
+
+        .baixo-esq {
+            bottom: 0;
+            left: 0;
+            background-color: green;
+        }
+
+        .baixo-dir {
+            bottom: 0;
+            right: 0;
+            background-color: blue;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="bloco topo-esq">Esquerda em Cima</div>
+    <div class="bloco topo-dir">Direita em Cima</div>
+    <div class="bloco baixo-esq">Esquerda em Baixo</div>
+    <div class="bloco baixo-dir">Direita em Baixo</div>
+
+</body>
+</html>

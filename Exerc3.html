@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercício 3 - Formulário</title>
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+
+        h2 {
+            color: #333;
+        }
+
+        .container-form {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            width: 300px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .campo {
+            margin-bottom: 15px;
+        }
+
+        input[type="text"] {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box; /* Importante para o preenchimento não sair da caixa */
+        }
+
+        /* AQUI ESTÁ A COR DO BOTÃO */
+        .botao-colorido {
+            background-color: #27ae60; /* Verde */
+            color: white;               /* Cor da letra */
+            padding: 12px;
+            border: none;               /* Remove bordas cinzas padrão */
+            border-radius: 5px;
+            width: 100%;
+            font-weight: bold;
+            font-size: 16px;
+            cursor: pointer;            /* Faz a mãozinha aparecer */
+            transition: background 0.3s;
+        }
+
+        .botao-colorido:hover {
+            background-color: #219150; /* Muda de cor ao passar o mouse */
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Exercício 3 - Formulário</h2>
+
+    <div class="container-form">
+        <form>
+            <div class="campo">
+                <label>Nome:</label>
+                <input type="text" placeholder="Digite seu nome">
+            </div>
+
+            <div class="campo">
+                <label>Assunto:</label>
+                <input type="text" placeholder="Sobre o que quer falar?">
+            </div>
+
+            <button type="button" class="botao-colorido">
+                Enviar Formulário
+            </button>
+        </form>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,20 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 30px;
+    background-color: #f4f4f4;
+}
+
+h2 {
+    color: #333;
+    border-left: 5px solid #27ae60;
+    padding-left: 10px;
+}
+
+p {
+    background-color: white;
+    padding: 15px;
+    border: 1px solid #ddd;
+    margin-bottom: 20px; 
+    color: #555;
+    line-height: 1.5; 
+}
